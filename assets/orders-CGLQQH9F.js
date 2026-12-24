@@ -1,0 +1,1 @@
+var e=`bd:session-orders`,t=[];function n(){try{let n=sessionStorage.getItem(e);n&&(t=JSON.parse(n))}catch{}return t}function r(r){t=[r,...n().filter(e=>e.ref!==r.ref)].slice(0,10);try{sessionStorage.setItem(e,JSON.stringify(t))}catch{}}export{r as n,n as t};

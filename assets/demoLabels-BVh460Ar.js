@@ -1,0 +1,1 @@
+var e=`DEMO — NOT A VERIFIED CUSTOMER REVIEW`;export{e as t};
